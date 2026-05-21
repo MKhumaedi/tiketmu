@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tiketmu - Event Booking Application
 
 Tiketmu is a premium event booking platform built with React, Express, Prisma, and Supabase.
@@ -75,3 +76,7 @@ The application will be accessible at: `http://localhost:3000`
 - `npm run build`: Builds the application for production
 - `npm run preview`: Previews the production build
 - `npm run lint`: Runs TypeScript type checking
+=======
+# tiketmu
+tiketmuuu
+>>>>>>> b98c3106723d1a59e603bfe7e0b87887dc8e78b1
